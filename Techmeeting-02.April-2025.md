@@ -2,8 +2,9 @@
 * Wordpress ist Legacy System
 * Modernes, ansprechendes Design mit Option für "barebone" oldschool Webseite (Zielgruppenorientiert)
 * LanSuite CMS und Module
-* Rechnervermietung, Anmeldung und Catering verbinden mit dem Intranet vor Ort (Lukas Server)
+* Rechnervermietung, Anmeldung und Catering ("Pizza bestellen") verbinden mit dem Intranet vor Ort (Lukas Server)
 * FTP Server mit Anmeldedaten der registrierten und "lizensierten Teilnehmer"
+* Finanzübersicht
 
 `**Intranet:**`
 * Dedicated Server: UT2004, Battlefield 1942 Demo
