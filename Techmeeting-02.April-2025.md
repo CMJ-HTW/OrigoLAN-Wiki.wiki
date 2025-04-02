@@ -13,6 +13,8 @@
 * FTP Server 
 * Ticketsystem für die Teilnehmer und Ready Indikatoren
 * Information (IP Adresse, Teilnehmer, Infos) für den Admin und den Veranstalter vor Ort
+* Login für die Teilnehmer vor Ort um IP Adresse und weitere Information (z.B. Supporttickets) den einzelnen Teilnehmern zuzuweisen
+- Logindaten sind die gleichen wie auf der Webseite
 
 
 MiniLAN (Karaoke Abend HTW) wird der dedicated Server getestet und wird über WiFi durchgeführt. Lukas ist Admin.
