@@ -17,4 +17,4 @@
 - Logindaten sind die gleichen wie auf der Webseite
 
 
-MiniLAN (Karaoke Abend HTW) wird der dedicated Server getestet und wird über WiFi durchgeführt. Lukas ist Admin.
+**MiniLAN (Karaoke Abend HTW) `25.04.2025 - 26.04.2025` wird der dedicated Server getestet und wird über WiFi durchgeführt. Lukas ist Admin.**
